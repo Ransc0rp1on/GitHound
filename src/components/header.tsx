@@ -11,13 +11,13 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-6 px-4">
-        <Link href="/" className="flex items-center gap-2 font-semibold">
+        <Link href="/" className="flex items-center gap-2.5 font-semibold">
           <Image
             src="/images/logo.png"
             alt="GitHound"
-            width={42}
-            height={28}
-            className="h-7 w-auto rounded"
+            width={60}
+            height={40}
+            className="h-10 w-auto"
           />
           <span className="text-[15px] tracking-tight">
             Git<span className="text-accent">Hound</span>
