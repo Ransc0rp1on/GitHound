@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/images/logo.png" alt="GitHound logo" width="280" />
+</p>
+
 # GitHound 🐕
 
 **Discover the best security tools on GitHub.**

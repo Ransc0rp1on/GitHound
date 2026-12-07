@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ShieldIcon } from "@/components/icons";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Readme",
@@ -12,10 +12,14 @@ export default function ReadmePage() {
     <div className="mx-auto max-w-4xl px-4 py-12">
       {/* Hero */}
       <div className="mb-12">
-        <div className="flex items-center gap-2 text-sm font-medium text-accent">
-          <ShieldIcon className="h-4 w-4" />
-          Project Documentation
-        </div>
+        <Image
+          src="/images/logo.png"
+          alt="GitHound logo"
+          width={140}
+          height={94}
+          priority
+          className="mb-5 h-20 w-auto"
+        />
         <h1 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
           GitHound <span className="text-accent">Readme</span>
         </h1>

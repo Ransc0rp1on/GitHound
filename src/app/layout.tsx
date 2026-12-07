@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   },
   description:
     "Search, discover and evaluate the best open-source security and pentesting tools on GitHub — with quality filters and trending discovery.",
+  icons: {
+    icon: "/images/logo.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ShieldIcon } from "./icons";
 
 const NAV = [
   { href: "/", label: "Search" },
@@ -12,9 +12,13 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-6 px-4">
         <Link href="/" className="flex items-center gap-2 font-semibold">
-          <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent text-accent-foreground">
-            <ShieldIcon className="h-4 w-4" />
-          </span>
+          <Image
+            src="/images/logo.png"
+            alt="GitHound"
+            width={42}
+            height={28}
+            className="h-7 w-auto rounded"
+          />
           <span className="text-[15px] tracking-tight">
             Git<span className="text-accent">Hound</span>
           </span>
