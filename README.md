@@ -51,6 +51,11 @@ GITHUB_TOKEN=ghp_xxx
 - [ ] Phase 4 — AI-powered natural-language search
 - [ ] Phase 5 — collections, bookmarks, notifications
 
+## Authors
+
+- [Ransc0rp1on](https://github.com/Ransc0rp1on)
+- [V3CTARUS](https://github.com/V3CTARUS)
+
 ## License
 
 MIT

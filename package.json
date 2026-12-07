@@ -2,6 +2,20 @@
   "name": "githound",
   "version": "0.1.0",
   "private": true,
+  "author": {
+    "name": "Ransc0rp1on",
+    "url": "https://github.com/Ransc0rp1on"
+  },
+  "contributors": [
+    {
+      "name": "Ransc0rp1on",
+      "url": "https://github.com/Ransc0rp1on"
+    },
+    {
+      "name": "V3CTARUS",
+      "url": "https://github.com/V3CTARUS"
+    }
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
