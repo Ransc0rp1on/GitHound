@@ -2,6 +2,9 @@
   "name": "githound",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "author": {
     "name": "Ransc0rp1on",
     "url": "https://github.com/Ransc0rp1on"
