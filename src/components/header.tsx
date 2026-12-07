@@ -4,6 +4,7 @@ import { ShieldIcon } from "./icons";
 const NAV = [
   { href: "/", label: "Search" },
   { href: "/trending", label: "Trending" },
+  { href: "/readme", label: "Readme" },
 ];
 
 export function Header() {
