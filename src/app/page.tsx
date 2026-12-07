@@ -19,7 +19,10 @@ export default function Home() {
         </div>
         <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
           Find the right{" "}
-          <span className="text-accent">security tools</span> on GitHub
+          <span className="bg-gradient-to-r from-[#6746f9] to-[#648bf8] bg-clip-text text-transparent">
+            security tools
+          </span>{" "}
+          on GitHub
         </h1>
         <p className="mt-4 max-w-2xl text-base text-muted-foreground sm:text-lg">
           Search, filter and evaluate open-source pentesting, OSINT and
